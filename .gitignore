@@ -1,0 +1,25 @@
+# Scala / sbt
+target/
+project/target/
+project/project/
+.bloop/
+.bsp/
+.metals/
+metals.sbt
+
+# scala-cli / scala build
+.scala-build/
+
+# Compiled class files / artifacts
+*.class
+*.log
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
